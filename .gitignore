@@ -213,4 +213,4 @@ __marimo__/
 results_/
 
 # Images
-*./png
+*.png
