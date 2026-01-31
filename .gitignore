@@ -215,6 +215,8 @@ results_/
 # Images
 *.png
 
-*.html
-
 xgb_classification_refactored copy.ipynb
+
+# Gifs
+create_gif*.py
+*.gif
