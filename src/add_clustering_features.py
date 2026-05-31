@@ -12,11 +12,12 @@ import pandas as pd
 import numpy as np
 from pathlib import Path
 
-# Paths
-PROC_DIR = Path("..") / "data" / "processed"
-RAW_DIR = Path("..") / "data" / "raw"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+PROC_DIR = REPO_ROOT / "data" / "processed"
+RAW_DIR = REPO_ROOT / "data" / "raw"
 
 KEY_COLS = ["student_id", "code_module", "code_presentation"]
+
 
 def main():
     # Load feature store
@@ -97,8 +98,9 @@ def main():
 
     # Show new columns
     new_cols = ["clicks_vs_cohort", "clicks_velocity", "last_active_day", "days_since_last_activity"]
-    print(f"\nNew feature summary:")
+    print("\nNew feature summary:")
     print(df[new_cols].describe().round(2))
+
 
 if __name__ == "__main__":
     main()

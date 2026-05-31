@@ -6,3 +6,4 @@ seaborn
 jupyterlab
 xgboost
 optuna
+yellowbrick
